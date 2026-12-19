@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>www.yjsp.com(点击进入)_酒类电商平台入口_酒水采购与批发</title>
+<meta name="description" content="www.yjsp.com(点击进入)是酒类电商平台入口，提供白酒、红酒、啤酒、洋酒的批发采购与零售服务，支持正品溯源、整箱发货和门店配送。">
+<meta name="keywords" content="www.yjsp.com(点击进入),酒类电商平台,酒水批发,白酒采购,红酒代理">
+<meta name="author" content="www.yjsp.com(点击进入)">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="www.yjsp.com(点击进入)_酒类电商平台入口_酒水采购与批发">
+<meta property="og:description" content="酒类电商平台入口，白酒、红酒、啤酒、洋酒批发采购与零售，正品溯源，整箱发货，门店配送。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yjsp.com/">
+<style>
+:root{
+  --brand:#8c1d3b;
+  --brand-dark:#6a1329;
+  --brand-soft:#f6e7eb;
+  --accent:#c9963f;
+  --ink:#241c1f;
+  --ink-2:#4a3f44;
+  --muted:#7c7076;
+  --line:#e6dde0;
+  --bg:#fbf8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(36,28,31,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.5vw,1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,3.2vw,2.05rem);letter-spacing:.5px}
+h3{font-size:clamp(1.08rem,2vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.02rem;color:var(--brand);letter-spacing:.3px}
+.logo-mark{width:34px;height:34px;flex:0 0 34px;border-radius:9px;background:linear-gradient(140deg,var(--brand),#b8304f);color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:-.5px}
+.logo span{white-space:nowrap}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{padding:.5rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);transition:background .2s,color .2s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.nav-toggle{
+  display:none;margin-left:auto;width:42px;height:38px;border:1px solid var(--line);
+  background:#fff;border-radius:10px;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.nav-toggle i{display:block;width:18px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.nav-toggle.open i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle.open i:nth-child(2){opacity:0}
+.nav-toggle.open i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 80% -10%,rgba(201,150,63,.22),transparent 60%),
+    linear-gradient(160deg,#fff 0%,var(--brand-soft) 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--brand);font-size:.8rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);margin-bottom:.8rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);max-width:46ch;font-size:clamp(1rem,1.8vw,1.1rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:11px;border:1px solid transparent;
+  font-weight:600;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(140,29,59,.25)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(140,29,59,.35);outline-offset:2px}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;text-align:center}
+.stat b{display:block;color:var(--brand);font-size:1.25rem;line-height:1.2}
+.stat small{color:var(--muted);font-size:.78rem}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:60ch;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:.35rem}
+.sec-head p{color:var(--muted);margin:0}
+
+.cards{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#dccdd3}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#efe6e9}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .thumb img{transform:scale(1.04)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem}
+.tagline{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.6rem}
+.tag{font-size:.74rem;background:var(--brand-soft);color:var(--brand-dark);padding:.2rem .55rem;border-radius:999px;border:1px solid #eed9df}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.88rem;color:var(--ink-2);transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex:1 1 220px;max-width:340px}
+.search-box input{
+  flex:1;padding:.5rem .85rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;color:var(--ink);font:inherit;font-size:.9rem;
+}
+.search-box input:focus{outline:2px solid rgba(140,29,59,.3);border-color:var(--brand)}
+.empty-note{display:none;color:var(--muted);font-size:.92rem;padding:1.2rem 0}
+.empty-note.show{display:block}
+
+/* feature band */
+.band{background:linear-gradient(150deg,#2a1620,#4b1a2c);color:#f7eef1}
+.band .sec-head p{color:#d9bfc7}
+.band .kicker{color:#e0b469}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1rem}
+.band-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:1.2rem}
+.band-item h3{color:#fff;margin-bottom:.4rem}
+.band-item p{color:#ddc6cd;font-size:.9rem;margin:0}
+
+/* article list */
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;margin-bottom:1rem}
+.article h3{margin-bottom:.35rem}
+.article .meta{font-size:.8rem;color:var(--muted);margin-bottom:.5rem;display:flex;flex-wrap:wrap;gap:.7rem}
+.article p{margin:0 0 .7rem;color:var(--ink-2);font-size:.94rem}
+.article-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .75rem;
+  font-size:.82rem;color:var(--ink-2);transition:.18s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.saved{background:#fdf3e2;border-color:var(--accent);color:#8a6216}
+.more-text{display:none;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line);color:var(--ink-2);font-size:.93rem}
+.more-text.open{display:block}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-weight:600;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{color:var(--brand);font-weight:700;transition:transform .2s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+.cta{background:var(--brand-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cta-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.cta-list{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.cta-list li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-2);font-size:.94rem}
+.cta-list li::before{content:"✓";color:var(--brand);font-weight:700}
+.cta-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+
+/* footer */
+.site-footer{background:#241a1e;color:#cbb9c0;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;text-align:center;color:#9c8a91;font-size:.82rem}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#241a1e;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(140,29,59,.35);opacity:0;pointer-events:none;transition:.25s;z-index:110;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero p.lead{max-width:none}
+  .cta-inner{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem .8rem .8rem;gap:.1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-bottom:1px solid var(--line)}
+  .header-inner{position:relative}
+  .stats{grid-template-columns:1fr;gap:.6rem}
+  .search-box{margin-left:0;max-width:none;flex-basis:100%}
+  .footer-grid{grid-template-columns:1fr;gap:1.3rem}
+  section{padding:1.9rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="www.yjsp.com(点击进入) 首页">
+      <span class="logo-mark" aria-hidden="true">YJ</span>
+      <span>www.yjsp.com(点击进入)</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="siteNav">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#about">平台简介</a>
+      <a href="#products">酒类货品</a>
+      <a href="#supply">供应链保障</a>
+      <a href="#news">行业资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">入驻合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">酒类电商平台 · 正品直达</span>
+        <h1>www.yjsp.com(点击进入)：<em>酒水批发与采购</em>的一站式线上平台</h1>
+        <p class="lead">从白酒名酒、进口红酒到精酿啤酒与洋酒配置，www.yjsp.com(点击进入)为餐厅、酒吧、商超、团购客户与个人消费者提供价格透明、批次可查、整箱直发的酒类采购服务。点击进入平台，即可完成选品、比价、下单与门店配送的全流程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览酒类货品</a>
+          <a class="btn btn-ghost" href="#join">申请成为合作商户</a>
+        </div>
+        <div class="stats" aria-label="平台数据概览">
+          <div class="stat"><b>12,600+</b><small>在售 SKU 数量</small></div>
+          <div class="stat"><b>318</b><small>覆盖城市配送</small></div>
+          <div class="stat"><b>48 小时</b><small>仓内发货时效</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=70"
+             alt="www.yjsp.com(点击进入)酒类电商平台上展示的红葡萄酒与酒杯陈列" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About Platform</span>
+        <h2>关于 www.yjsp.com(点击进入) 酒类电商平台</h2>
+        <p>以“正品、透明、快交付”为核心原则，把传统酒水批发路径搬到线上。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1569529465841-dfecdab7503b?auto=format&fit=crop&w=700&q=70" alt="白酒瓶身与礼盒在酒柜中的陈列场景" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <h3>名酒专区，批次可查</h3>
+            <p>白酒、酱酒、清香型与浓香型产品均标注生产批次与出库记录，www.yjsp.com(点击进入)支持扫码核验，减少采购环节中的信息不对称。</p>
+            <div class="tagline"><span class="tag">白酒采购</span><span class="tag">批次溯源</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516594915697-87eb3b1c14ea?auto=format&fit=crop&w=700&q=70" alt="进口红葡萄酒瓶与葡萄在木桌上的特写" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <h3>进口红酒，原瓶直采</h3>
+            <p>法国、智利、意大利、澳洲等产区的红酒与起泡酒按年份、等级、适饮期分类上架，提供整箱与拼单两种采购方式，适合餐饮与礼品渠道。</p>
+            <div class="tagline"><span class="tag">红酒代理</span><span class="tag">原瓶直采</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=700&q=70" alt="精酿啤酒杯与琥珀色酒液在吧台上" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <h3>精酿啤酒，冷链发货</h3>
+            <p>覆盖小麦白啤、IPA、世涛等风格，按箱发货并使用恒温包装，保障风味稳定，为酒吧与非堂食渠道提供稳定补货计划。</p>
+            <div class="tagline"><span class="tag">啤酒批发</span><span class="tag">冷链配送</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Products</span>
+        <h2>酒类货品分类与前端筛选</h2>
+        <p>选择品类标签或输入关键词，页面会即时过滤符合条件的酒类货品，方便快速定位采购目标。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="货品筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="baijiu" aria-pressed="false">白酒</button>
+        <button class="chip" data-filter="redwine" aria-pressed="false">红酒</button>
+        <button class="chip" data-filter="beer" aria-pressed="false">啤酒</button>
+        <button class="chip" data-filter="spirit" aria-pressed="false">洋酒</button>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索酒类货品</label>
+          <input id="searchInput" type="search" placeholder="搜索酒品名称 / 产区 / 规格" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="cards" id="productGrid">
+        <article class="card" data-cat="baijiu" data-keywords="酱香 白酒 名酒 宴席 礼盒">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1598114982199-8081f2b0d9d1?auto=format&fit=crop&w=700&q=70" alt="酱香型白酒礼盒与酒瓶的陈列实拍" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <h3>酱香型白酒 · 宴席装</h3>
+            <p>适合婚宴、商务接待与节庆送礼，支持定制外箱与整箱直发，www.yjsp.com(点击进入)标注每批次出厂信息。</p>
+            <div class="tagline"><span class="tag">白酒</span><span class="tag">整箱发货</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="baijiu" data-keywords="清香 纯粮 口粮酒 餐饮渠道">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1638944257005-f4caac26e3f2?auto=format&fit=crop&w=700&q=70" alt="清香型纯粮白酒瓶身与倒酒动作特写" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <h3>清香型纯粮白酒 · 餐饮款</h3>
+            <p>主打餐饮渠道口粮酒定位，价格带清晰、补货周期短，适合中小餐馆与社区店的日常走量。</p>
+            <div class="tagline"><span class="tag">白酒批发</span><span class="tag">餐饮渠道</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="redwine" data-keywords="法国 波尔多 干红 红酒 年份">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1474722883778-792e7990302f?auto=format&fit=crop&w=700&q=70" alt="法国波尔多产区干红葡萄酒瓶与高脚杯" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <h3>法国波尔多干红 · 年份款</h3>
+            <p>按年份与等级分档，附中文背标与产地说明。www.yjsp.com(点击进入)提供适饮期建议，帮助餐饮客户搭配菜单。</p>
+            <div class="tagline"><span class="tag">红酒</span><span class="tag">产区直采</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="redwine" data-keywords="智利 赤霞珠 新世界 红酒代理">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?auto=format&fit=crop&w=700&q=70" alt="智利赤霞珠红酒整箱与酒标细节展示" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <h3>智利赤霞珠 · 新世界款</h3>
+            <p>果香直接、单宁柔和，适合入门与日常佐餐；红酒代理客户可申请区域价格档与季度返利政策。</p>
+            <div class="tagline"><span class="tag">红酒代理</span><span class="tag">新世界产区</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="beer" data-keywords="精酿 IPA 冷链 啤酒 啤酒批发">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=700&q=70" alt="精酿IPA啤酒在玻璃杯中呈现的泡沫与酒花色泽" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <h3>精酿 IPA · 冷链整箱</h3>
+            <p>突出酒花香气与苦度平衡，恒温仓发货，酒吧与精酿店可按周制定补货节奏。</p>
+            <div class="tagline"><span class="tag">啤酒批发</span><span class="tag">冷链</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="spirit" data-keywords="威士忌 洋酒 酒吧 单麦">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1527281400683-1aae777175f8?auto=format&fit=crop&w=700&q=70" alt="单一麦芽威士忌酒瓶与威士忌杯中的冰块" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <h3>单一麦芽威士忌 · 洋酒款</h3>
+            <p>面向酒吧、夜店与威士忌爱好者，提供年份梯度配置与调酒基酒组合方案，起订量灵活。</p>
+            <div class="tagline"><span class="tag">洋酒</span><span class="tag">调酒基酒</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的酒类货品，请更换关键词或切换品类标签。</p>
+    </div>
+  </section>
+
+  <section id="supply" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Supply Chain</span>
+        <h2>酒水供应链保障与采购体验</h2>
+        <p>酒类是强信任品类，www.yjsp.com(点击进入)从准入、仓储、配送与售后四个环节建立可核查的流程。</p>
+      </div>
+      <div class="band-grid">
+        <div class="band-item">
+          <h3>供应商准入审核</h3>
+          <p>上架前核验品牌授权、酒类流通许可与质检材料，周期性抽检在售批次，避免来源不清的货品进入平台。</p>
+        </div>
+        <div class="band-item">
+          <h3>恒温仓储体系</h3>
+          <p>白酒与红酒分区存放，红酒与精酿啤酒采用控温库位，减少高温与震动对酒体风味的影响。</p>
+        </div>
+        <div class="band-item">
+          <h3>整箱直发与门店配送</h3>
+          <p>支持整箱直发、区域仓配与最后一公里门店配送，上海市、广州市、成都市等重点城市可实现次日达。</p>
+        </div>
+        <div class="band-item">
+          <h3>破损与售后处理</h3>
+          <p>签收时拍摄外箱与瓶身照片即可发起售后，破损件按约定补发或退款，流程节点可在订单页查看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insights</span>
+        <h2>酒类采购资讯与市场观察</h2>
+        <p>面向餐饮、酒水经销商与个人消费者，整理与采购决策相关的价格、选品与渠道话题。点击“展开全文”可查看完整点评。</p>
+      </div>
+
+      <article class="article">
+        <h3>节庆备货：酒水批发如何安排库存节奏</h3>
+        <div class="meta"><span>2026-12-02</span><span>采购指南</span><span>阅读约 6 分钟</span></div>
+        <p>节庆前后酒水需求波动明显，提前锁定价格带与物流窗口比单纯压货更重要。餐饮客户可依据近三个月的动销数据，把白酒宴席装与红酒中档款设为主推，同时保留少量高价名酒用于商务接待，避免资金占用过高。</p>
+        <div class="more-text" hidden>在实际操作中，建议把备货分成“基础量 + 弹性量”两部分：基础量按日常走量计算，弹性量在节前四周根据门店预订情况追加。www.yjsp.com(点击进入)支持分批下单与合并发货，商户可在后台查看批次、库存与到货节点，减少临时调货带来的成本波动。此外，啤酒与洋酒的组合搭配有助于提升客单价，适合以套餐形式向消费者推荐。</div>
+        <div class="article-actions">
+          <button class="mini-btn toggle-more" aria-expanded="false">展开全文</button>
+          <button class="mini-btn like-btn" data-count="42">点赞 <span>42</span></button>
+          <button class="mini-btn save-btn">收藏</button>
+          <button class="mini-btn copy-btn" data-link="#news">复制链接</button>
+        </div>
+      </article>
+
+      <article class="article">
+        <h3>红酒代理选品：看懂产区、等级与适饮期</h3>
+        <div class="meta"><span>2026-11-28</span><span>选品解析</span><span>阅读约 5 分钟</span></div>
+        <p>红酒代理的利润空间往往取决于选品结构，而不是单一爆款。理解产区风格、等级标识与适饮期，能够帮助商户在采购时判断真实的销售周期，避免把需要陈年的酒款放进快周转货架。</p>
+        <div class="more-text" hidden>对新世界与旧世界红酒的区分，可以通过酒标信息与口感走向快速判断：旧世界强调产区与风土表达，新世界通常果香更直接、口感更易接受。www.yjsp.com(点击进入)在货品详情中列出年份、等级、适饮区间与推荐搭配菜系，代理客户可据此安排货架陈列与菜单建议，提高复购率。</div>
+        <div class="article-actions">
+          <button class="mini-btn toggle-more" aria-expanded="false">展开全文</button>
+          <button class="mini-btn like-btn" data-count="31">点赞 <span>31</span></button>
+          <button class="mini-btn save-btn">收藏</button>
+          <button class="mini-btn copy-btn" data-link="#news">复制链接</button>
+        </div>
+      </article>
+
+      <article class="article">
+        <h3>精酿啤酒渠道补货：冷链与周转的两个关键点</h3>
+        <div class="meta"><span>2026-11-19</span><span>渠道运营</span><span>阅读约 4 分钟</span></div>
+        <p>精酿啤酒对温度与运输时间敏感，补货周期越短，风味稳定性越好。酒吧与非堂食渠道可把单次进货量控制在两周消耗量以内，配合平台冷链发货节奏降低积压风险。</p>
+        <div class="more-text" hidden>在选品上，IPA、白啤与世涛通常形成高低搭配，满足不同客群口味。www.yjsp.com(点击进入)的啤酒类目按风格与苦度标注参数，并提示保质期与最佳饮用窗口，便于采购人员在一张表内完成补货规划。</div>
+        <div class="article-actions">
+          <button class="mini-btn toggle-more" aria-expanded="false">展开全文</button>
+          <button class="mini-btn like-btn" data-count="18">点赞 <span>18</span></button>
+          <button class="mini-btn save-btn">收藏</button>
+          <button class="mini-btn copy-btn" data-link="#news">复制链接</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于 www.yjsp.com(点击进入)酒类电商平台入口与采购流程的高频疑问。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">www.yjsp.com(点击进入)是做什么的平台？<span class="plus">+</span></button>
+          <div class="faq-a">它是酒类电商平台入口，连接酒水品牌供应商与餐饮、商超、团购及个人消费者，提供白酒、红酒、啤酒与洋酒的选品、比价与配送服务。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">个人可以单瓶购买吗？<span class="plus">+</span></button>
+          <div class="faq-a">可以。平台同时支持整箱批发与零售拼单，部分低价口粮酒与精酿啤酒按瓶起售，页面会标注最小起订量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何确认酒品为正品？<span class="plus">+</span></button>
+          <div class="faq-a">货品详情页提供品牌授权信息、生产批次与出库记录，支持扫码核验；红酒与洋酒另附中文背标与产地说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">配送范围与时效如何？<span class="plus">+</span></button>
+          <div class="faq-a">覆盖 318 个城市，重点城市支持次日达，常规订单仓内 48 小时内发货；红酒与精酿啤酒采用控温包装。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">商家入驻需要哪些材料？<span class="plus">+</span></button>
+          <div class="faq-a">需提供营业执照、酒类流通相关许可、品牌授权或进货凭证。提交后由平台审核，审核通过即可开通店铺与上架货品。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="cta">
+    <div class="wrap cta-inner">
+      <div>
+        <span class="kicker" style="color:#a97c2b;font-weight:700;font-size:.82rem;letter-spacing:2px">Partnership</span>
+        <h2>成为 www.yjsp.com(点击进入) 的合作商户</h2>
+        <p>无论你是酒水经销商、餐饮门店还是品牌方，都可以通过平台获得稳定的货源、透明的价格与可视化的订单管理能力。</p>
+        <ul class="cta-list">
+          <li>区域价格档与季度返利政策，适合红酒代理与白酒批发客户</li>
+          <li>批量采购支持对公结算与开票，账期方案可按合作层级申请</li>
+          <li>提供货架建议、组合套餐与活动素材，帮助提升酒水动销</li>
+          <li>专属客户经理对接补货、售后与物流异常处理</li>
+        </ul>
+      </div>
+      <div class="cta-box">
+        <h3 style="margin-top:0">在线登记合作意向</h3>
+        <p style="color:var(--muted);font-size:.9rem;margin-bottom:1rem">填写后平台将在 1 个工作日内与您联系，确认品类与配送区域。</p>
+        <form id="joinForm" novalidate>
+          <div style="display:grid;gap:.7rem">
+            <label style="display:grid;gap:.3rem;font-size:.88rem;color:var(--ink-2)">
+              联系人
+              <input type="text" name="name" required placeholder="请输入联系人姓名" style="padding:.55rem .8rem;border:1px solid var(--line);border-radius:9px;font:inherit">
+            </label>
+            <label style="display:grid;gap:.3rem;font-size:.88rem;color:var(--ink-2)">
+              联系方式
+              <input type="text" name="contact" required placeholder="手机号或企业邮箱" style="padding:.55rem .8rem;border:1px solid var(--line);border-radius:9px;font:inherit">
+            </label>
+            <label style="display:grid;gap:.3rem;font-size:.88rem;color:var(--ink-2)">
+              合作类型
+              <select name="type" style="padding:.55rem .8rem;border:1px solid var(--line);border-radius:9px;font:inherit;background:#fff">
+                <option>酒水经销 / 批发</option>
+                <option>餐饮门店采购</option>
+                <option>红酒代理加盟</option>
+                <option>品牌方入驻</option>
+              </select>
+            </label>
+            <button class="btn btn-primary" type="submit" style="margin-top:.4rem">提交合作意向</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>www.yjsp.com(点击进入)</h4>
+        <p style="margin:0;color:#b7a4ab">酒类电商平台入口，提供白酒、红酒、啤酒与洋酒的批发采购与零售配送服务，坚持正品溯源与透明报价。</p>
+      </div>
+      <div>
+        <h4>货品分类</h4>
+        <ul>
+          <li><a href="#products">白酒采购</a></li>
+          <li><a href="#products">红酒代理</a></li>
+          <li><a href="#products">啤酒批发</a></li>
+          <li><a href="#products">洋酒与调酒基酒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#supply">供应链保障</a></li>
+          <li><a href="#news">采购资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">合作入驻</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>招商合作：400-800-1890</li>
+          <li>售后咨询：service@yjsp.com</li>
+          <li>服务时间：每日 9:00 - 21:00</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 www.yjsp.com(点击进入) 酒类电商平台 · 理性饮酒，未成年人不得购买酒类商品</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 商品筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 文章展开全文 */
+  document.querySelectorAll('.toggle-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var article = btn.closest('.article');
+      var more = article.querySelector('.more-text');
+      var open = more.classList.toggle('open');
+      more.hidden = false;
+      btn.textContent = open ? '收起全文' : '展开全文';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + btn.dataset.link;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); },
+        function(){ toast('复制失败，请手动复制地址'); });
+      } else {
+        toast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 合作表单 */
+  var joinForm = document.getElementById('joinForm');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = joinForm.elements['name'].value.trim();
+    var contact = joinForm.elements['contact'].value.trim();
+    if(!name || !contact){
+      toast('请先填写联系人与联系方式');
+      return;
+    }
+    toast('提交成功，平台将在 1 个工作日内联系您');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.yjsp.com/#website",
+      "url": "https://www.yjsp.com/",
+      "name": "www.yjsp.com(点击进入)",
+      "description": "酒类电商平台入口，提供白酒、红酒、啤酒、洋酒的批发采购与零售服务。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.yjsp.com/#organization",
+      "name": "www.yjsp.com(点击进入)",
+      "url": "https://www.yjsp.com/",
+      "description": "酒水批发与采购的一站式线上平台，支持正品溯源、整箱发货与门店配送。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "400-800-1890",
+        "contactType": "customer service",
+        "availableLanguage": ["zh-CN"]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.yjsp.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "www.yjsp.com(点击进入)是做什么的平台？",
+          "acceptedAnswer": {"@type": "Answer", "text": "它是酒类电商平台入口，连接酒水品牌供应商与餐饮、商超、团购及个人消费者，提供白酒、红酒、啤酒与洋酒的选品、比价与配送服务。"}
+        },
+        {
+          "@type": "Question",
+          "name": "个人可以单瓶购买吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以。平台同时支持整箱批发与零售拼单，部分低价口粮酒与精酿啤酒按瓶起售，页面会标注最小起订量。"}
+        },
+        {
+          "@type": "Question",
+          "name": "如何确认酒品为正品？",
+          "acceptedAnswer": {"@type": "Answer", "text": "货品详情页提供品牌授权信息、生产批次与出库记录，支持扫码核验；红酒与洋酒另附中文背标与产地说明。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
